@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "description": "视频分析自进化专有名词热词库与 ASR 同音错词校对映射表",
+  "hotwords": [
+    "Claude",
+    "Gemini",
+    "DeepSeek",
+    "DeepSeek-V3",
+    "Mistral Large",
+    "Cohere",
+    "SynthID",
+    "ModelSpec",
+    "AI for Science",
+    "Plugin Marketplace",
+    "递归自我改进",
+    "纳维-斯托克斯",
+    "智谱"
+  ],
+  "replacements": {
+    "Cloud模型": "Claude模型",
+    "Cloud 3.5": "Claude 3.5",
+    "Cloud每次": "Claude每次",
+    "Cloud credits": "Claude credits",
+    "地规自我改进": "递归自我改进",
+    "智朴": "智谱",
+    "Gemna": "Gemini",
+    "EM Context": "1M Context",
+    "Cohair": "Cohere",
+    "miss tro": "Mistral",
+    "Mistro": "Mistral",
+    "deep seek v3": "DeepSeek-V3",
+    "deepseek 3": "DeepSeek-V3"
+  },
+  "history": [
+    {
+      "term": "DeepSeek-V3",
+      "aliases": [
+        "deep seek v3",
+        "deepseek 3"
+      ],
+      "source": "seed_glossary",
+      "timestamp": "2026-10-30T16:00:00"
+    }
+  ]
+}
